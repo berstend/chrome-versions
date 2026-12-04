@@ -1,6 +1,26 @@
 [
   {
     "channel": "dev",
+    "chromium_main_branch_position": 1760933,
+    "hashes": {
+      "angle": "67024f7466b2ff4681d665076d2508df0dd7ece2",
+      "chromium": "733e89afbbda2d790bec96938771a08b509a9a95",
+      "dawn": "c92b218628cd74bdabf9783e885f7ced41e92c5a",
+      "devtools": "bea0577be0800ecbe254a6fd3d1a7a97b366ca54",
+      "pdfium": "5a24338b9bbe8c466b1f705a9dd5a67432b3a447",
+      "skia": "4e9f3c7c71f0dfb4a700a54f538d4e8d75724f87",
+      "v8": "5dc979d1da5fe84a258f741f16d64ff46cc918db",
+      "webrtc": "708ca7197f32f9910efb005f14bbfe8be2a25353"
+    },
+    "milestone": 161,
+    "platform": "mac",
+    "previous_version": "160.0.8171.0",
+    "time": 1796407177590,
+    "version": "161.0.8198.0",
+    "date": "2026-12-4"
+  },
+  {
+    "channel": "dev",
     "chromium_main_branch_position": 1748523,
     "hashes": {
       "angle": "95d77966a9a074aea1c5e36c78a96640f0b88713",
@@ -978,25 +998,5 @@
     "time": 1764795549113,
     "version": "144.0.7559.3",
     "date": "2025-12-3"
-  },
-  {
-    "channel": "dev",
-    "chromium_main_branch_position": 1547147,
-    "hashes": {
-      "angle": "57b8f80127e0e1dbf3cf7d936cd569e6ebecbf90",
-      "chromium": "47d0033e811304587b3385b32d9e4a714815cbed",
-      "dawn": "f48e51efdbe3a87ee6b2b727436b3c25dfbc9d08",
-      "devtools": "3720b2d4d8ae073898159891ca8b6727a1a191e5",
-      "pdfium": "21a5abba11669e5c1ebb28babccaee6108045583",
-      "skia": "b5dc8c3494ace79b156b6689030b48a40d3efb0e",
-      "v8": "b96cbbf4f37a272679fdca8fd533cc8dae1206c9",
-      "webrtc": "59391e5e8ae6c4da9aa464d199d57e4a62a7d961"
-    },
-    "milestone": 144,
-    "platform": "mac",
-    "previous_version": "144.0.7524.0",
-    "time": 1763745959036,
-    "version": "144.0.7534.0",
-    "date": "2025-11-21"
   }
 ]
