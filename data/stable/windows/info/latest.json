@@ -1,20 +1,20 @@
 {
   "channel": "stable",
-  "chromium_main_branch_position": 1739869,
+  "chromium_main_branch_position": 1758256,
   "hashes": {
-    "angle": "2ec7b6db14f29fe82a4e69f8037811717b9cd92f",
-    "chromium": "feb46ee808abee961e9321277b70b55697d3f8ad",
-    "dawn": "8630c3c627c4b76719efac8be0824cb43b26d1c3",
-    "devtools": "40da9a2f224cd64c35cc55d804891e70885339ba",
-    "pdfium": "8ebce9f265a884d64320228ce83b383d7d5b6c06",
-    "skia": "0426edc17189413179d678b2cb18ba27d97a364b",
-    "v8": "f2f87d7723b08e31fde6cca9148937ce907309cf",
-    "webrtc": "e4a7ca72d35873b589b3b5cb85bb016c60b2534d"
+    "angle": "13067911ee6f424c65b31ee781791a28c3916569",
+    "chromium": "5a8465c2f0d8a642643ed08b19b7070c354b5cad",
+    "dawn": "180f72c21685e3f33bf2e7448b028d5f7a3254c2",
+    "devtools": "270fa6a37f4ee99aa88c18b72065a7fae50073d0",
+    "pdfium": "d58b0bd23f85b20f603d16effe387ac4bfaedab3",
+    "skia": "bfb86041879c5552e8a138f7d703bde059e2f3a3",
+    "v8": "f5349d9e6131bae953ae813abecd43949782069b",
+    "webrtc": "af168e84bf68c2224eb4646cb142d0552276cf8e"
   },
-  "milestone": 159,
+  "milestone": 160,
   "platform": "windows",
-  "previous_version": "159.0.8154.58",
-  "time": 1796244085576,
-  "version": "159.0.8154.59",
-  "date": "2026-12-2"
+  "previous_version": "159.0.8154.59",
+  "time": 1796846177242,
+  "version": "160.0.8195.19",
+  "date": "2026-12-9"
 }

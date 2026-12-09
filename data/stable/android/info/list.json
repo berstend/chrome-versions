@@ -1,6 +1,66 @@
 [
   {
     "channel": "stable",
+    "chromium_main_branch_position": 1758256,
+    "hashes": {
+      "angle": "13067911ee6f424c65b31ee781791a28c3916569",
+      "chromium": "a0dd112bd0c97c7a7e6a330c33856bd93c33c089",
+      "dawn": "180f72c21685e3f33bf2e7448b028d5f7a3254c2",
+      "devtools": "270fa6a37f4ee99aa88c18b72065a7fae50073d0",
+      "pdfium": "d58b0bd23f85b20f603d16effe387ac4bfaedab3",
+      "skia": "bfb86041879c5552e8a138f7d703bde059e2f3a3",
+      "v8": "f5349d9e6131bae953ae813abecd43949782069b",
+      "webrtc": "af168e84bf68c2224eb4646cb142d0552276cf8e"
+    },
+    "milestone": 160,
+    "platform": "android",
+    "previous_version": "159.0.8154.80",
+    "time": 1796842938468,
+    "version": "160.0.8195.35",
+    "date": "2026-12-9"
+  },
+  {
+    "channel": "stable",
+    "chromium_main_branch_position": 1739869,
+    "hashes": {
+      "angle": "2ec7b6db14f29fe82a4e69f8037811717b9cd92f",
+      "chromium": "31a9f51e3f01cbe6cf335dc5a9ddda8d45ad300e",
+      "dawn": "8630c3c627c4b76719efac8be0824cb43b26d1c3",
+      "devtools": "40da9a2f224cd64c35cc55d804891e70885339ba",
+      "pdfium": "8ebce9f265a884d64320228ce83b383d7d5b6c06",
+      "skia": "0426edc17189413179d678b2cb18ba27d97a364b",
+      "v8": "f2f87d7723b08e31fde6cca9148937ce907309cf",
+      "webrtc": "e4a7ca72d35873b589b3b5cb85bb016c60b2534d"
+    },
+    "milestone": 159,
+    "platform": "android",
+    "previous_version": "159.0.8154.58",
+    "time": 1796842938468,
+    "version": "159.0.8154.80",
+    "date": "2026-12-9"
+  },
+  {
+    "channel": "stable",
+    "chromium_main_branch_position": 1727472,
+    "hashes": {
+      "angle": "5325970247c108762b103c803fda46d81ce23c67",
+      "chromium": "4444bad66feb3116c91d41bbb7d59af62bb9b9c2",
+      "dawn": "e522a029d42b98403ca6d1979e8c6607ed61b12a",
+      "devtools": "42cb92fdc3b3ef7af0b2f07ad232c9439f2fa7bf",
+      "pdfium": "65a1784fbce7c80d4e3e226f69d56e28de06425b",
+      "skia": "398bc27b7debbe2a494698fd090be72a86f4eaa2",
+      "v8": "87d7094b57ea42ac78cc43b88db46808eca9829f",
+      "webrtc": "fb1c41a93d92d4188f068f437d80ef2c4b50c3a9"
+    },
+    "milestone": 158,
+    "platform": "android",
+    "previous_version": "158.0.8127.108",
+    "time": 1796765231601,
+    "version": "158.0.8127.125",
+    "date": "2026-12-8"
+  },
+  {
+    "channel": "stable",
     "chromium_main_branch_position": 1739869,
     "hashes": {
       "angle": "2ec7b6db14f29fe82a4e69f8037811717b9cd92f",
@@ -938,65 +998,5 @@
     "time": 1791310473138,
     "version": "155.0.8059.39",
     "date": "2026-10-6"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1689415,
-    "hashes": {
-      "angle": "e12217f3e133cb1029b050d893b1806d141483be",
-      "chromium": "4ed32028bcb2d00bc07a8880eb85aca80c9c5ec6",
-      "dawn": "38bc7fb0b3a024d05212958ae843e4ddf8c44ff1",
-      "devtools": "66df492aaa0129d090937e933dd44c5389ab24d2",
-      "pdfium": "2358b16c1947eff67f0732754af6b3c4e1715ff9",
-      "skia": "2466dcf3937437e217e7f284afe0e1aae15891ce",
-      "v8": "b3d6849efaf11696198e15b32290e6d6b0d540c1",
-      "webrtc": "dbaaaf413fe8c1d01c340af1a461c069960f43fc"
-    },
-    "milestone": 154,
-    "platform": "android",
-    "previous_version": "154.0.8037.126",
-    "time": 1791310473138,
-    "version": "154.0.8037.127",
-    "date": "2026-10-6"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1689415,
-    "hashes": {
-      "angle": "802a8704ca940b633b731493ee192e0661eb8cdd",
-      "chromium": "5bbbefeff14f16f56713e7a3a3e58328aa48e6a5",
-      "dawn": "38bc7fb0b3a024d05212958ae843e4ddf8c44ff1",
-      "devtools": "66df492aaa0129d090937e933dd44c5389ab24d2",
-      "pdfium": "2358b16c1947eff67f0732754af6b3c4e1715ff9",
-      "skia": "2466dcf3937437e217e7f284afe0e1aae15891ce",
-      "v8": "31fac3bef58c3def36b0760e4ddc54ec77099596",
-      "webrtc": "3a8b0c76e6b7bf0e72141047f82eb2c3f4862c8d"
-    },
-    "milestone": 154,
-    "platform": "android",
-    "previous_version": "154.0.8037.93",
-    "time": 1790905920000,
-    "version": "154.0.8037.94",
-    "date": "2026-10-2"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1689415,
-    "hashes": {
-      "angle": "e12217f3e133cb1029b050d893b1806d141483be",
-      "chromium": "8eaafabb47f12210d524f648b78bce074fa3c83e",
-      "dawn": "38bc7fb0b3a024d05212958ae843e4ddf8c44ff1",
-      "devtools": "66df492aaa0129d090937e933dd44c5389ab24d2",
-      "pdfium": "2358b16c1947eff67f0732754af6b3c4e1715ff9",
-      "skia": "2466dcf3937437e217e7f284afe0e1aae15891ce",
-      "v8": "b3d6849efaf11696198e15b32290e6d6b0d540c1",
-      "webrtc": "dbaaaf413fe8c1d01c340af1a461c069960f43fc"
-    },
-    "milestone": 154,
-    "platform": "android",
-    "previous_version": "154.0.8037.94",
-    "time": 1790905920000,
-    "version": "154.0.8037.126",
-    "date": "2026-10-2"
   }
 ]
