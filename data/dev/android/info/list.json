@@ -1,6 +1,26 @@
 [
   {
     "channel": "dev",
+    "chromium_main_branch_position": 1767837,
+    "hashes": {
+      "angle": "186961c371a204fdb9633ecf349748ded654d596",
+      "chromium": "79bd5bb59d3aa45af7ba617484bb89b2f01452c9",
+      "dawn": "935d4b0d8799230665f048807c4df85252ab0449",
+      "devtools": "0c2253174089c990daf0fcb5600037eeab50fb1f",
+      "pdfium": "7febbd6a8148712538cee229965ec27e39a405ec",
+      "skia": "70e962ca979edb5a7e99eb20cdd201dc6eb21585",
+      "v8": "b3955b3015b139092d9ec1f99e6bdfa7827f29f2",
+      "webrtc": "6bd2418dc94b02e673fed89b98b15b6165fddf6b"
+    },
+    "milestone": 161,
+    "platform": "android",
+    "previous_version": "161.0.8207.0",
+    "time": 1796991161894,
+    "version": "161.0.8212.0",
+    "date": "2026-12-11"
+  },
+  {
+    "channel": "dev",
     "chromium_main_branch_position": 1764250,
     "hashes": {
       "angle": "de0b72d981ec96f64e5c0d44107a407cb220e18a",
@@ -978,25 +998,5 @@
     "time": 1770304912490,
     "version": "146.0.7668.0",
     "date": "2026-2-5"
-  },
-  {
-    "channel": "dev",
-    "chromium_main_branch_position": 1575635,
-    "hashes": {
-      "angle": "d2c5705d7f42ad3103063d72b4de20c4788a6f17",
-      "chromium": "55dab6a349cbe8729f105a0f2e4028f09470f12a",
-      "dawn": "0196ac47adc576fe7bf900a7c53f5e496f75ee75",
-      "devtools": "8dab279f2320a4b4bfe833b0ad1bd3d3647ada27",
-      "pdfium": "fd276cd4eb7d682fc748fad0980be9bfbd46aaf5",
-      "skia": "ffda8cd92c78a837b7c2621440d7ad3aa0217dce",
-      "v8": "9470f3c2c605f6fd0c96334e5a3dbf4eb437a58c",
-      "webrtc": "3c99d96e135d4a4422238ff4149bc8c28df4c102"
-    },
-    "milestone": 146,
-    "platform": "android",
-    "previous_version": "146.0.7647.8",
-    "time": 1769694082409,
-    "version": "146.0.7655.6",
-    "date": "2026-1-29"
   }
 ]

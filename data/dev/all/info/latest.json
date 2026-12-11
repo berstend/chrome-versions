@@ -1,82 +1,82 @@
 {
   "windows": {
     "channel": "dev",
-    "chromium_main_branch_position": 1760933,
+    "chromium_main_branch_position": 1767837,
     "hashes": {
-      "angle": "67024f7466b2ff4681d665076d2508df0dd7ece2",
-      "chromium": "733e89afbbda2d790bec96938771a08b509a9a95",
-      "dawn": "c92b218628cd74bdabf9783e885f7ced41e92c5a",
-      "devtools": "bea0577be0800ecbe254a6fd3d1a7a97b366ca54",
-      "pdfium": "5a24338b9bbe8c466b1f705a9dd5a67432b3a447",
-      "skia": "4e9f3c7c71f0dfb4a700a54f538d4e8d75724f87",
-      "v8": "5dc979d1da5fe84a258f741f16d64ff46cc918db",
-      "webrtc": "708ca7197f32f9910efb005f14bbfe8be2a25353"
+      "angle": "186961c371a204fdb9633ecf349748ded654d596",
+      "chromium": "79bd5bb59d3aa45af7ba617484bb89b2f01452c9",
+      "dawn": "935d4b0d8799230665f048807c4df85252ab0449",
+      "devtools": "0c2253174089c990daf0fcb5600037eeab50fb1f",
+      "pdfium": "7febbd6a8148712538cee229965ec27e39a405ec",
+      "skia": "70e962ca979edb5a7e99eb20cdd201dc6eb21585",
+      "v8": "b3955b3015b139092d9ec1f99e6bdfa7827f29f2",
+      "webrtc": "6bd2418dc94b02e673fed89b98b15b6165fddf6b"
     },
     "milestone": 161,
     "platform": "windows",
-    "previous_version": "160.0.8171.0",
-    "time": 1796407155922,
-    "version": "161.0.8198.0",
-    "date": "2026-12-4"
+    "previous_version": "161.0.8198.0",
+    "time": 1797013506278,
+    "version": "161.0.8212.0",
+    "date": "2026-12-11"
   },
   "mac": {
     "channel": "dev",
-    "chromium_main_branch_position": 1760933,
+    "chromium_main_branch_position": 1767837,
     "hashes": {
-      "angle": "67024f7466b2ff4681d665076d2508df0dd7ece2",
-      "chromium": "733e89afbbda2d790bec96938771a08b509a9a95",
-      "dawn": "c92b218628cd74bdabf9783e885f7ced41e92c5a",
-      "devtools": "bea0577be0800ecbe254a6fd3d1a7a97b366ca54",
-      "pdfium": "5a24338b9bbe8c466b1f705a9dd5a67432b3a447",
-      "skia": "4e9f3c7c71f0dfb4a700a54f538d4e8d75724f87",
-      "v8": "5dc979d1da5fe84a258f741f16d64ff46cc918db",
-      "webrtc": "708ca7197f32f9910efb005f14bbfe8be2a25353"
+      "angle": "186961c371a204fdb9633ecf349748ded654d596",
+      "chromium": "79bd5bb59d3aa45af7ba617484bb89b2f01452c9",
+      "dawn": "935d4b0d8799230665f048807c4df85252ab0449",
+      "devtools": "0c2253174089c990daf0fcb5600037eeab50fb1f",
+      "pdfium": "7febbd6a8148712538cee229965ec27e39a405ec",
+      "skia": "70e962ca979edb5a7e99eb20cdd201dc6eb21585",
+      "v8": "b3955b3015b139092d9ec1f99e6bdfa7827f29f2",
+      "webrtc": "6bd2418dc94b02e673fed89b98b15b6165fddf6b"
     },
     "milestone": 161,
     "platform": "mac",
-    "previous_version": "160.0.8171.0",
-    "time": 1796407177590,
-    "version": "161.0.8198.0",
-    "date": "2026-12-4"
+    "previous_version": "161.0.8198.0",
+    "time": 1797013544500,
+    "version": "161.0.8212.0",
+    "date": "2026-12-11"
   },
   "linux": {
     "channel": "dev",
-    "chromium_main_branch_position": 1760933,
+    "chromium_main_branch_position": 1767837,
     "hashes": {
-      "angle": "67024f7466b2ff4681d665076d2508df0dd7ece2",
-      "chromium": "733e89afbbda2d790bec96938771a08b509a9a95",
-      "dawn": "c92b218628cd74bdabf9783e885f7ced41e92c5a",
-      "devtools": "bea0577be0800ecbe254a6fd3d1a7a97b366ca54",
-      "pdfium": "5a24338b9bbe8c466b1f705a9dd5a67432b3a447",
-      "skia": "4e9f3c7c71f0dfb4a700a54f538d4e8d75724f87",
-      "v8": "5dc979d1da5fe84a258f741f16d64ff46cc918db",
-      "webrtc": "708ca7197f32f9910efb005f14bbfe8be2a25353"
+      "angle": "186961c371a204fdb9633ecf349748ded654d596",
+      "chromium": "79bd5bb59d3aa45af7ba617484bb89b2f01452c9",
+      "dawn": "935d4b0d8799230665f048807c4df85252ab0449",
+      "devtools": "0c2253174089c990daf0fcb5600037eeab50fb1f",
+      "pdfium": "7febbd6a8148712538cee229965ec27e39a405ec",
+      "skia": "70e962ca979edb5a7e99eb20cdd201dc6eb21585",
+      "v8": "b3955b3015b139092d9ec1f99e6bdfa7827f29f2",
+      "webrtc": "6bd2418dc94b02e673fed89b98b15b6165fddf6b"
     },
     "milestone": 161,
     "platform": "linux",
-    "previous_version": "160.0.8171.0",
-    "time": 1796407179324,
-    "version": "161.0.8198.0",
-    "date": "2026-12-4"
+    "previous_version": "161.0.8198.0",
+    "time": 1797013545882,
+    "version": "161.0.8212.0",
+    "date": "2026-12-11"
   },
   "android": {
     "channel": "dev",
-    "chromium_main_branch_position": 1764250,
+    "chromium_main_branch_position": 1767837,
     "hashes": {
-      "angle": "de0b72d981ec96f64e5c0d44107a407cb220e18a",
-      "chromium": "ecaa1008cdedb70fe34d9dd37811d3330e583cb9",
-      "dawn": "a19ebfda44c1685dd8c0c03957466d07ee01eb63",
-      "devtools": "a3b349b5eda5b25ab987402bf55b8551cb581015",
-      "pdfium": "9469fd74d12d2ed03cbbf600962d95cb032bf7b9",
-      "skia": "2b9f839cad00ca8e0ddecb7a0d870fe7ce33f835",
-      "v8": "3f43cb1fa70a37926ca663ad0f4593b524ef5ec1",
-      "webrtc": "3fab625fac72cb62d7ecc2e55a9d253613d2a5ca"
+      "angle": "186961c371a204fdb9633ecf349748ded654d596",
+      "chromium": "79bd5bb59d3aa45af7ba617484bb89b2f01452c9",
+      "dawn": "935d4b0d8799230665f048807c4df85252ab0449",
+      "devtools": "0c2253174089c990daf0fcb5600037eeab50fb1f",
+      "pdfium": "7febbd6a8148712538cee229965ec27e39a405ec",
+      "skia": "70e962ca979edb5a7e99eb20cdd201dc6eb21585",
+      "v8": "b3955b3015b139092d9ec1f99e6bdfa7827f29f2",
+      "webrtc": "6bd2418dc94b02e673fed89b98b15b6165fddf6b"
     },
     "milestone": 161,
     "platform": "android",
-    "previous_version": "161.0.8198.0",
-    "time": 1796728108867,
-    "version": "161.0.8207.0",
-    "date": "2026-12-8"
+    "previous_version": "161.0.8207.0",
+    "time": 1796991161894,
+    "version": "161.0.8212.0",
+    "date": "2026-12-11"
   }
 }
