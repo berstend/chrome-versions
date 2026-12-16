@@ -2,19 +2,19 @@
   "channel": "stable",
   "chromium_main_branch_position": 1739869,
   "hashes": {
-    "angle": "2ec7b6db14f29fe82a4e69f8037811717b9cd92f",
-    "chromium": "dddaafb376caed960222ec039fe068737c3bb2db",
-    "dawn": "8630c3c627c4b76719efac8be0824cb43b26d1c3",
+    "angle": "a7c669049dfa4981aa817c3132148d7e765645e2",
+    "chromium": "2a7b1f031fc4b877e64bbd3fd319b8ebe3d95db2",
+    "dawn": "0628d9c29036aa59b0a6a27b9586ae8bf5340719",
     "devtools": "40da9a2f224cd64c35cc55d804891e70885339ba",
-    "pdfium": "8ebce9f265a884d64320228ce83b383d7d5b6c06",
-    "skia": "0426edc17189413179d678b2cb18ba27d97a364b",
-    "v8": "f2f87d7723b08e31fde6cca9148937ce907309cf",
+    "pdfium": "0e1e2a6f7b72d979f6771d922c61c3c52323632a",
+    "skia": "9512aca3e71f1f5b9d8148e3936b43e7213d3c91",
+    "v8": "ac27cdef9f6b34eb0df0842974001cc4fcca4dbc",
     "webrtc": "e4a7ca72d35873b589b3b5cb85bb016c60b2534d"
   },
   "milestone": 159,
   "platform": "linux",
-  "previous_version": "158.0.8127.107",
-  "time": 1796759229111,
-  "version": "159.0.8154.58",
-  "date": "2026-12-8"
+  "previous_version": "159.0.8154.58",
+  "time": 1797371115040,
+  "version": "159.0.8154.107",
+  "date": "2026-12-15"
 }
