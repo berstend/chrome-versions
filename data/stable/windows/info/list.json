@@ -1,6 +1,66 @@
 [
   {
     "channel": "stable",
+    "chromium_main_branch_position": 1758256,
+    "hashes": {
+      "angle": "69076251d8de236eae14cafed2ce9ea2a2496079",
+      "chromium": "c939902b6dafdbe4085a31c5703569f2efd56588",
+      "dawn": "483bcc46f0740c10c5285ed68e0ddcab7b899f5d",
+      "devtools": "bdaddeea1247953d5fea726d2e7a6af5e8c423ea",
+      "pdfium": "2fa2c9379bbb8842a626b7a4e90c85c0742df8bc",
+      "skia": "76fcf8104f8e39bf7944f168436a7b195afbeea3",
+      "v8": "0270a46d728e10b4a1c09f079da0fcf6b4bd2ff8",
+      "webrtc": "af168e84bf68c2224eb4646cb142d0552276cf8e"
+    },
+    "milestone": 160,
+    "platform": "windows",
+    "previous_version": "160.0.8195.44",
+    "time": 1797446620115,
+    "version": "160.0.8195.45",
+    "date": "2026-12-16"
+  },
+  {
+    "channel": "stable",
+    "chromium_main_branch_position": 1758256,
+    "hashes": {
+      "angle": "69076251d8de236eae14cafed2ce9ea2a2496079",
+      "chromium": "5889dad322d30e3302e2bdaed2c4ad7cdb46a4a6",
+      "dawn": "483bcc46f0740c10c5285ed68e0ddcab7b899f5d",
+      "devtools": "bdaddeea1247953d5fea726d2e7a6af5e8c423ea",
+      "pdfium": "2fa2c9379bbb8842a626b7a4e90c85c0742df8bc",
+      "skia": "76fcf8104f8e39bf7944f168436a7b195afbeea3",
+      "v8": "0270a46d728e10b4a1c09f079da0fcf6b4bd2ff8",
+      "webrtc": "af168e84bf68c2224eb4646cb142d0552276cf8e"
+    },
+    "milestone": 160,
+    "platform": "windows",
+    "previous_version": "160.0.8195.19",
+    "time": 1797446620115,
+    "version": "160.0.8195.44",
+    "date": "2026-12-16"
+  },
+  {
+    "channel": "stable",
+    "chromium_main_branch_position": 1739869,
+    "hashes": {
+      "angle": "a7c669049dfa4981aa817c3132148d7e765645e2",
+      "chromium": "8701f795aef2317462b981fbc4c2b2a084601d2e",
+      "dawn": "0628d9c29036aa59b0a6a27b9586ae8bf5340719",
+      "devtools": "40da9a2f224cd64c35cc55d804891e70885339ba",
+      "pdfium": "0e1e2a6f7b72d979f6771d922c61c3c52323632a",
+      "skia": "9512aca3e71f1f5b9d8148e3936b43e7213d3c91",
+      "v8": "ac27cdef9f6b34eb0df0842974001cc4fcca4dbc",
+      "webrtc": "e4a7ca72d35873b589b3b5cb85bb016c60b2534d"
+    },
+    "milestone": 159,
+    "platform": "windows",
+    "previous_version": "159.0.8154.108",
+    "time": 1797446620115,
+    "version": "159.0.8154.109",
+    "date": "2026-12-16"
+  },
+  {
+    "channel": "stable",
     "chromium_main_branch_position": 1739869,
     "hashes": {
       "angle": "2ec7b6db14f29fe82a4e69f8037811717b9cd92f",
@@ -938,65 +998,5 @@
     "time": 1792096715578,
     "version": "155.0.8059.85",
     "date": "2026-10-15"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1697595,
-    "hashes": {
-      "angle": "cccf60cde32c911b017a315b82235df61da5057b",
-      "chromium": "5869fe313571d75152b77813cf0a4ee26a4e6df0",
-      "dawn": "42d0e90fe3552a2a8e95ca8e506bc19bbda12729",
-      "devtools": "a7b389bcb341f6e5e1bfa107992d3c327db75736",
-      "pdfium": "39f0ed4a657e53ed743a16d10d77dec086a08e03",
-      "skia": "29ed1e87a0a50f3d8347e988842d9d59e7573efa",
-      "v8": "712e1808de2d7416f1276d0deb1ee4ac978132b8",
-      "webrtc": "5bd86a2f17a35dfc986b87d058f511e45805bd1d"
-    },
-    "milestone": 155,
-    "platform": "windows",
-    "previous_version": "155.0.8059.82",
-    "time": 1792096715578,
-    "version": "155.0.8059.84",
-    "date": "2026-10-15"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1697595,
-    "hashes": {
-      "angle": "cccf60cde32c911b017a315b82235df61da5057b",
-      "chromium": "c56fe5daef8be123f68808a4bb705ff378cd2019",
-      "dawn": "42d0e90fe3552a2a8e95ca8e506bc19bbda12729",
-      "devtools": "cd7bfad9bba968ac23ba67e538f9e1d499991d25",
-      "pdfium": "39f0ed4a657e53ed743a16d10d77dec086a08e03",
-      "skia": "29ed1e87a0a50f3d8347e988842d9d59e7573efa",
-      "v8": "d89479ac5446a374c55a35be19b5a23437558d99",
-      "webrtc": "5bd86a2f17a35dfc986b87d058f511e45805bd1d"
-    },
-    "milestone": 155,
-    "platform": "windows",
-    "previous_version": "155.0.8059.81",
-    "time": 1792096715578,
-    "version": "155.0.8059.82",
-    "date": "2026-10-15"
-  },
-  {
-    "channel": "stable",
-    "chromium_main_branch_position": 1706539,
-    "hashes": {
-      "angle": "3b89d84e9d59f75675ac4e2bef58fc068a9f0577",
-      "chromium": "5a93aa59e3043e747eff68659dcf7d20193d160e",
-      "dawn": "0a2c7df818e285d6db0f085135139cda04cee8bb",
-      "devtools": "7faa7f9641216eeed0f5e2edb0cb4f0880f0b651",
-      "pdfium": "bdbf2370351cc700ee409d8626ee062b5eab0038",
-      "skia": "95ee33d7ec7791ab9c071675710a14fe6408ae4f",
-      "v8": "8ce248ef8f7f71c04f7faaac249a37d340279f52",
-      "webrtc": "3987dfb7b952b5c86cb7d93370d48416a81d6397"
-    },
-    "milestone": 156,
-    "platform": "windows",
-    "previous_version": "156.0.8078.35",
-    "time": 1792010708854,
-    "version": "156.0.8078.36",
-    "date": "2026-10-14"
   }
 ]
