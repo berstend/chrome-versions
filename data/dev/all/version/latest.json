@@ -1,22 +1,22 @@
 {
   "windows": {
-    "version": "161.0.8212.0",
-    "milestone": 161,
-    "date": "2026-12-11"
+    "version": "162.0.8222.0",
+    "milestone": 162,
+    "date": "2026-12-18"
   },
   "mac": {
-    "version": "161.0.8212.0",
-    "milestone": 161,
-    "date": "2026-12-11"
+    "version": "162.0.8222.0",
+    "milestone": 162,
+    "date": "2026-12-18"
   },
   "linux": {
-    "version": "161.0.8212.0",
-    "milestone": 161,
-    "date": "2026-12-11"
+    "version": "162.0.8222.0",
+    "milestone": 162,
+    "date": "2026-12-18"
   },
   "android": {
-    "version": "161.0.8218.0",
-    "milestone": 161,
-    "date": "2026-12-15"
+    "version": "162.0.8222.0",
+    "milestone": 162,
+    "date": "2026-12-18"
   }
 }
